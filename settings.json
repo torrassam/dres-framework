@@ -1,0 +1,83 @@
+{
+    "sites":{
+        "coordinates" : { 
+            "iberian": [-2.2, -1.6, 39.4, 40.0],
+            "highatlas": [-7.5, -6.9, 31.0, 31.4],
+            "corsica" : [8.9, 9.5, 41.9, 42.4],
+            "cyprus" : [32.5, 33.3, 34.8, 35.2],
+            "turkey" : [27.4, 28.2, 37.25, 37.75],
+            "basilicata": [15.45, 16.15, 40.15, 40.65]
+            },
+
+        "long_names" : {
+            "iberian": "Iberian Woodland",
+            "highatlas": "High Atlas Dryland",
+            "corsica" :  "Corsican Woodland",
+            "cyprus" : "Paphos Forest",
+            "turkey" : "Aegean Mixed Forest",
+            "basilicata" : "Appenine Woodland"
+            },
+
+        "labels" : {
+            "iberian": "IW",
+            "highatlas": "HAD",
+            "corsica" :  "CW",
+            "cyprus" : "PF",
+            "turkey" : "AMF",
+            "basilicata" : "AW"
+            },
+
+        "area_coords" : {
+            "iberian": [-7.0, 2.0, 35.9, 43.8],
+            "highatlas": [-10.2, -0.9, 27.6, 35.9],
+            "corsica" : [8.4, 9.8, 41.25, 43.1],
+            "cyprus" : [32.2, 34.7, 34.5, 35.8],
+            "turkey" : [23.7, 33.0, 34.8, 41.1],
+            "basilicata": [13.0, 18.5, 36.5, 42.7]
+            },
+
+        "colors" : {
+            "iberian": "yellowgreen",
+            "highatlas": "brown",
+            "corsica" :  "goldenrod",
+            "cyprus" : "darkorange",
+            "turkey" : "slateblue",
+            "basilicata" : "mediumvioletred"
+            }
+        },
+
+    "lccs":{
+        "covers" : {"50":"forest_evergreen",
+                "70":"forest_evergreen", "71":"forest_evergreen", "72":"forest_evergreen",
+                "60":"forest_deciduous", "61":"forest_deciduous", "62":"forest_deciduous",
+                "80":"forest_deciduous", "81":"forest_deciduous", "82":"forest_deciduous",
+                "40":"forest_mixed",
+                "90":"forest_mixed",
+                "100":"forest_mixed",
+                "120":"shrubland", "121":"shrubland", "122":"shrubland",
+                "150":"shrubland", "151":"shrubland", "152":"shrubland", "153":"shrubland",
+                "110":"grassland", "130":"grassland",
+                "140":"wetland", "160":"wetland", "170":"wetland", "180":"wetland",
+                "200":"bare", "201":"bare", "202":"bare",
+                "10":"crop", "11":"crop", "12":"crop",
+                "20":"crop", "30":"crop",
+                "190":"urban",
+                "210":"water",
+                "220":"snow_ice"
+                },
+
+        "covers_id" : {"crop":0,
+                "water":0,
+                "snow_ice":0,
+                "urban":0,
+                "forest_evergreen":1,
+                "forest_deciduous":2,
+                "forest_mixed":3,
+                "mosaic veg":3,
+                "shrubland":4,
+                "grassland":5,
+                "wetland":6,
+                "bare":7
+                }
+        }
+}
