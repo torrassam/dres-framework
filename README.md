@@ -1,6 +1,6 @@
 # Drought Resilience Event-Based Framework
 
-Supplementary materials for: Torrassa et al.,*Assessing ecosystem resilience to drought: an event-based framework* Environmental and Sustainability Indicators, in production.
+Supplementary materials for: Torrassa et al., Assessing ecosystem resilience to drought: an event-based framework, *Environmental and Sustainability Indicators*, in production.
 
 ## Overview
 
