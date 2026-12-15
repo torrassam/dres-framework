@@ -1,6 +1,6 @@
-# Drought Resilience Metrics
+# Drought Resilience Event-Based Framework
 
-Supplementary materials for: ***A standardized methodology to identify context-specific drought resilience metrics*** (submitted to Ecological Indicators).
+Supplementary materials for: ***Assessing ecosystem resilience to drought: an event-based framework*** (Torrassa et al., in production, Environmental and Sustainability Indicators).
 
 ## Overview
 
